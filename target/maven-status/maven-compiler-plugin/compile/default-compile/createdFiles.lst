@@ -1,0 +1,13 @@
+com\poo2\biblioteca\classes\Item.class
+com\poo2\biblioteca\classes\Tcc.class
+com\poo2\biblioteca\classes\Periodico.class
+com\poo2\biblioteca\enums\EnumMidia.class
+com\poo2\biblioteca\classes\Midia.class
+com\poo2\biblioteca\classes\Relatório.class
+com\poo2\biblioteca\classes\Livro.class
+com\poo2\biblioteca\main\Biblioteca.class
+com\poo2\biblioteca\enums\EnumTcc.class
+com\poo2\biblioteca\enums\EnumItem.class
+com\poo2\biblioteca\enums\EnumPeriodico.class
+com\poo2\biblioteca\classes\Cartaz.class
+com\poo2\biblioteca\classes\Mapa.class
